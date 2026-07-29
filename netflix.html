@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .ul {
+            background-color: darkred;
+            float: right;
+
+
+        }
+
+        .li {
+            display: inline;
+
+            color: white;
+
+
+
+        }
+
+        .a {
+            padding: 10px;
+            margin: 20px;
+            margin-left: 60px;
+            font-size: 16px;
+            display: inline-block;
+            border: 3px solid white;
+            color: white;
+
+
+        }
+
+        body {
+            background: #141414;
+            color: rgb(0, 0, 0);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 90px;
+        }
+
+        .div1 {
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+            background-color: white;
+            width: fit-content;
+            margin-left: 60px;
+            margin-top: 40px;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .div1 img {
+            border-radius: 10px
+        }
+
+        .div2 {
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+            background-color: white;
+            width: fit-content;
+            margin-left: 30px;
+            
+            text-align: center;
+            display: inline-block;
+        }
+
+        .div2 img {
+            border-radius: 10px
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .div3 {
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+            background-color: white;
+            width: fit-content;
+            margin-left: 30px;
+            
+            text-align: center;
+            display: inline-block;
+        }
+
+        .div3 img {
+            border-radius: 10px
+        }
+
+        .div4 {
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+            background-color: white;
+            width: fit-content;
+            margin-left: 30px;
+            
+            text-align: center;
+
+            display: inline-block;
+        }
+
+        .div4 img {
+            border-radius: 10px
+        }
+
+        .div5 {
+            border-radius: 10px;
+
+            margin-bottom: 20px;
+            background-color: white;
+            width: fit-content;
+            margin-left: 30px;
+            
+            text-align: center;
+            display: inline-block;
+        }
+
+        .div5 img {
+            border-radius: 10px
+        }
+
+        .div1:hover img {
+            width: 220px;
+            height: 220px;
+        }
+
+        .div2:hover img {
+            width: 220px;
+            height: 220px;
+        }
+
+        .div3:hover img {
+            width: 220px;
+            height: 220px;
+        }
+
+        .div4:hover img {
+            width: 220px;
+            height: 220px;
+        }
+
+        .div5:hover img {
+            width: 220px;
+            height: 220px;
+        }
+        
+    </style>
+</head>
+
+<body class="body">
+    <header
+        style="background: #000; padding: 10px 40px; position: fixed; width: 100%; top: 0;  display: flex; justify-content: space-between; align-items: center; ">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" height="60">
+
+        <div>
+            <a href="#" style="color: white; margin: 0 15px; text-decoration: none;">Home</a>
+            <a href="#" style="color: white; margin: 0 15px; text-decoration: none;">Movies</a>
+            <a href="#" style="color: white; margin: 0 15px; text-decoration: none;">TV Shows</a>
+            <a href="#" style="color: white; margin: 0 15px; text-decoration: none;">My List</a>
+        </div>
+
+        <button
+            style="background: #e50914; color: white; border: none; padding: 8px 18px; border-radius: 4px; cursor: pointer; margin-right: 100px;">Sign
+            In</button>
+    </header>
+
+    <!-- <ul class="ul">
+        <li class="li"><a href="#" class="a">Home</a></li>
+        <li class="li"><a href="#" class="a">About us</a></li>
+        <li class="li"><a href="#" class="a">Contact us</a></li>
+        <li class="li"><a href="#" class="a">Login</a></li>
+        <li class="li"><a href="#" class="a">Trending</a></li>
+
+    </ul>
+    <img src="https://imgs.search.brave.com/vgc6y7cY6C6KNRbSz9yuEBYXj-L4cV5-yIXVOtJBHfE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTM3/Nzg2NzkxOC9waG90/by9taWxhbi1pdGFs/eS1hLW5ldGZsaXgt/bG9nby1pcy1zZWVu/LWR1cmluZy10aGUt/aG9tLXRlbXBvcmFy/eS1zdG9yZS1vcGVu/aW5nLXRvLWxhdW5j/aC10aGUtbmV3Lmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz01/eUdMdVBPS0dNSTI0/NXdhMVZwSzliNC00/R0R5dEluSnc5bGJP/YVVGak84PQ" alt="" height="85px" width="452px
+    " style="margin-right: 0;">
+    <img src="https://imgs.search.brave.com/tLDr-RZqECyY8Bc8VHd3PbT2MMT2DkIgPBLbHX-Zq-g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDQvTmV0ZmxpeC1F/bWJsZW0tNzAweDM5/NC5qcGc" height="100px" width="100px" alt="" style="display: block; margin-left: auto; margin-right: auto; margin-top: 10px;"> -->
+    <h1>Blockbuster Movies
+    </h1>
+    <div class="true">
+        <div class="div1">
+            <a href="https://www.netflix.com/in"><img
+                    src="https://imgs.search.brave.com/OQi-kiqjbTMXcjvnrE8S9b6BLdhuKFWmBRjdjZqpMhM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kaXNj/dXNzaW5nZmlsbS5u/ZXQvd3AtY29udGVu/dC9jYWNoZS9mbHlp/bmctcHJlc3MvMTYz/NDNkYTA3YzU3OWJj/MmJlYmRiMmFmMDU4/MjkwMTguanBn"
+                    alt="" height="200px" width="200px"></a>
+            <p>Obsession</p>
+
+        </div>
+        <div class="div2">
+            <a href="https://www.netflix.com/in"><img
+                    src="https://imgs.search.brave.com/2T1ksSjTWXArQNk-xdKxO05px6hC2jr-NmuLUG6Mb_c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmdh/ZGdldHMzNjBjZG4u/Y29tL2xhcmdlL0Ro/dXJhbmRoYXJfZnVs/bF8xNzY1OTYwMDQz/NDk2LmpwZz9kb3du/c2l6ZT05NTA6Kg"
+                    alt="" height="200px" width="200px"></a>
+            <p>Dhurandhar</p>
+
+        </div>
+        <div class="div3">
+            <a href="https://www.netflix.com/in"><img
+                    src="https://imgs.search.brave.com/LLQBHpOa6wqkOuo1JKJPVk0o5bOS8Bi1mm7d24H8LYE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/dGhlLWFtYXppbmct/c3BpZGVyLW1hbi1p/cy1vbi11cy1uZXRm/bGl4LW5vdy12MC02/ZTBxZWJzeWIzMzkx/LmpwZz93aWR0aD02/NDAmY3JvcD1zbWFy/dCZhdXRvPXdlYnAm/cz1mMjMyMmU2MzU4/ZTMwMWZiYjU5NWZh/ODdhN2FjYjA0ODIy/NzMwZjRl"
+                    alt="" height="200px" width="200px"></a>
+            <p>Spiderman</p>
+
+        </div>
+        <div class="div4">
+            <a href="https://www.netflix.com/in"><img
+                    src="https://imgs.search.brave.com/4rPRz-mjlfGZwl5NUy2JzrR-3shjd9y4qmvIOkw_3iA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/Zm9yYmVzLmNvbS5t/eC8yMDE4LzEyL0F2/ZW5nZXJzLUluZmlu/aXR5LVdhci1jb3Bp/YS0xMjgweDcwMC5q/cGc"
+                    alt="" height="200" width="200"></a>
+            <p>Avengers</p>
+
+        </div>
+        <div class="div5">
+            <a href="https://www.netflix.com/in"><img
+                    src="https://imgs.search.brave.com/_Pe3TOJ3ixH9lhYmCMbtL8MkVB_b1kdQoEMFECAUf-E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/Ymxhc3QtcmV2aWV3/LW1lZ2F0aHJlYWQt/djAtZWtqOTgwaWoy/dTNoMS5qcGVnP3dp/ZHRoPTY0MCZjcm9w/PXNtYXJ0JmF1dG89/d2VicCZzPWI0Yzgz/N2VjMmNjY2NlMGY2/OWYyMjBiNWU5M2M3/MmFmZDAwMjBmNjM"
+                    alt="" height="200px" width="200px"></a>
+            <p>Blast</p>
+
+        </div><br>
+    </div>
+    <h1>Trending now</h1>
+    <div class="div1">
+        <a href="https://www.netflix.com/in"><img
+                src="https://imgs.search.brave.com/JxSavzkXH1Zmq6uhUw25FcyYOGw7IpyNZxylceV6aNI/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvZW4vdGh1bWIv/NC80ZC9Ja2thX2Zp/bG1fcG9zdGVyLmpw/Zy81MTJweC1Ja2th/X2ZpbG1fcG9zdGVy/LmpwZw"
+                alt="" height="200px" width="200px"></a>
+        <p>Ikka</p>
+
+    </div>
+    <div class="div2">
+        <a href="https://www.netflix.com/in"><img
+                src="https://imgs.search.brave.com/_zQs2GEitNztJElkfX5NdSPGmOEVP4d3DE9ttYYU0xc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWNpbWcucHVibGlz/aHN0b3J5LmNvL3Ro/dW1iLzEzMjExNzgx/My5jbXM_aW1nc2l6/ZT0xMTEzMjQ2Jndp/ZHRoPTYxNiZyZXNp/emVtb2RlPTQ"
+                alt="" height="200px" width="200px"></a>
+        <p>Lock up</p>
+
+    </div>
+    <div class="div3">
+        <a href="https://www.netflix.com/in"><img
+                src="https://imgs.search.brave.com/yZEw34gpq_Z-QE2e39DY6I00wkMX1vtqa44vkgYgsaE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/dGVhY2gteW91LWEt/bGVzc29uLWl0cy1v/bi1uZXRmbGl4LXVz/YS1ub3Qtc3VyZS1v/Zi1vdGhlci12MC1m/cHI4eTVsenptNWgx/LmpwZz93aWR0aD02/NDAmY3JvcD1zbWFy/dCZhdXRvPXdlYnAm/cz0zZTMzZjllZDE5/YmI1ZjgxNTFjZmZl/OTkxYTM4OTkxZjI3/NGViM2Uz"
+                alt="" height="200px" width="200px"></a>
+        <p>Teach you a lesson</p>
+
+    </div>
+    <div class="div4">
+        <a href="https://www.netflix.com/in"><img
+                src="https://imgs.search.brave.com/eKWliomIs3WrZhZ1cPtf2P8s14I10WWHCTkWo0vCuIs/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvZW4vdGh1bWIv/OS85OC9NYWFfQmVo/ZW5fcG9zdGVyLmpw/Zy81MTJweC1NYWFf/QmVoZW5fcG9zdGVy/LmpwZw"
+                alt="" height="200" width="200"></a>
+        <p>Maa behen</p>
+
+    </div>
+    <div class="div5">
+        <a href="https://www.netflix.com/in"><img
+                src="https://imgs.search.brave.com/UOw4EuVdOMs_h42V0uOsd91u7pkHfaeADsICJQg9TI4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/ZGlzdHJpY3QuaW4v/bW92aWVzLWFzc2V0/cy9pbWFnZXMvY2lu/ZW1hL3BhdGktcGF0/bmktODM2MjUzZDAt/NGRkOC0xMWYxLThl/N2YtZmJiMjNhMTZl/YTk2LmpwZz9pbT1S/ZXNpemUsd2lkdGg9/MzIw"
+                alt="" height="200px" width="200px"></a>
+        <p>Pati patni aur woh do</p>
+
+    </div><br>
+    
+
+</body>
+
+</html>
